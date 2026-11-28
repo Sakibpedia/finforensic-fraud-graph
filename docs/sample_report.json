@@ -1,0 +1,31 @@
+{
+  "summary": "5 nodes",
+  "nodes": [
+    {
+      "node": "A",
+      "degree": 3,
+      "volume": 11350.0
+    },
+    {
+      "node": "B",
+      "degree": 2,
+      "volume": 19600.0
+    },
+    {
+      "node": "Acme Ltd",
+      "degree": 1,
+      "volume": 1200.0
+    },
+    {
+      "node": "Office Co",
+      "degree": 1,
+      "volume": 350.0
+    },
+    {
+      "node": "C",
+      "degree": 1,
+      "volume": 9800.0
+    }
+  ],
+  "mutual_pairs": []
+}

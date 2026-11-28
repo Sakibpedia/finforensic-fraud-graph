@@ -1,0 +1,18 @@
+[project]
+name = "finforensic-fraud-graph"
+version = "1.0.0"
+description = "Build a transfer graph and rank counterparties by degree and centrality signals."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["finforensic_fraud_graph*"]
